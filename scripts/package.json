@@ -1,0 +1,14 @@
+{
+  "name": "english-vocabulary-processor-scripts",
+  "version": "1.0.0",
+  "description": "Internal scripts for English Vocabulary Processor skill",
+  "private": true,
+  "scripts": {
+    "process": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
